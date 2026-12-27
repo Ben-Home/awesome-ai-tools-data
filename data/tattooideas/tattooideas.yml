@@ -1,0 +1,13 @@
+name: "TattooIdeas"
+description: "TattooIdeas generates tattoo concepts from a description or an image, and has free tools for lettering, Roman numerals, cost estimates and trying a design on a photo of your body."
+source_url: "https://tattooideas.app/"
+featured: false
+category:
+  - "tattoo-design"
+  - "image-generators"
+tags:
+  - "free-plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/tattooideas.app.ico"
+markdown: "## Overview\n\nTattooIdeas is a set of tools for planning a tattoo before seeing an artist. The AI generator works from a written idea, a style and a body placement. The site describes its output as a concept that a tattoo artist should redraw or adapt.\n\n## Key Features\n\n- AI tattoo generator with 20 styles and 21 body placements\n- Image to tattoo, stencil and cover-up concepts\n- Lettering in 31 font styles with PNG export\n- Virtual try-on that keeps the photo on the device\n\n## Pricing\n\nThe font generator, Roman numeral generator, virtual try-on and cost calculator are free without a login. AI designs cost 4 credits each. One-time credit packs start at $3.99 for 40 credits and do not expire.\n\n## Links\n\n- Website: <https://tattooideas.app/>\n- Pricing: <https://tattooideas.app/pricing>\n"
+updated_at: "2026-12-27 08:16"
