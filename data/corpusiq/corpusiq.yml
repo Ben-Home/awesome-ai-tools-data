@@ -1,0 +1,10 @@
+name: "CorpusIQ"
+description: "Hosted MCP server that connects 40+ business systems such as Stripe, Shopify, QuickBooks, HubSpot, GA4 and Klaviyo to ChatGPT, Claude and Perplexity, returning read-only, source-cited answers to business questions."
+source_url: "https://www.corpusiq.io/"
+category: "Data Analysis & BI"
+tags:
+  - "MCP"
+  - "Business Data"
+  - "Analytics"
+  - "Reporting"
+updated_at: "2026-12-27 14:20"
