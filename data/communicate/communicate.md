@@ -4,7 +4,7 @@ Communicate is an AI support agent. You give the assistant your help content, al
 
 ## Pricing
 
-Paid. There is no free plan. Activation costs $1, and plans run from $19 a month (Solo) to $299 a month (Scale).
+Paid. There is no free plan, but paid plans have a 3-day trial. Activation costs $1, and plans run from $19 a month (Solo) to $299 a month (Scale).
 
 ## Links
 
